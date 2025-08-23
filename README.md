@@ -28,4 +28,4 @@ This repository contains small Java projects completed as part of my learning jo
 👨‍💻 Author
 
 Shuja Ali
-GitHub: shuja-ali
+GitHub: Shuja06
